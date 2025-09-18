@@ -1,0 +1,251 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+
+
+}
+
+.wrapper {
+    width: 90%;
+    margin: 0 auto;
+}
+
+header{
+    background-color: black;
+    height: 60px;
+}
+header .wrapper{
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding:20px;
+    
+}
+
+header .wrapper .left{
+    
+}
+header .wrapper .left img{
+    width: 100px;
+
+}
+
+header .wrapper .right ul{
+    display: flex ;
+    gap: 30px;
+    list-style-type: none;
+    
+    
+}
+header .wrapper .right ul li a{
+    background-color: white;
+    padding: 10px 20px;
+    border-radius: 15px;
+    color: black;
+    text-decoration: none;
+}
+
+/* ----------------section1------------------- */
+section#home{
+    background-color:#008000;
+}
+ section#home .wrapper{
+    display: flex;
+    justify-content: space-between;
+    padding-top: 100px;
+    padding-bottom: 80px;
+    height: 68.5vh;
+
+ }
+ section#home .wrapper .left{
+    width: 35%;
+ }
+ section#home .wrapper .left h1{
+    font-size:60px;
+    color: white;
+ }
+ section#home .wrapper .left p{
+    background-color: white;
+    width:35%;
+    height: 30px;
+    padding: 5px 15px;
+    border-radius: 30px;
+    margin-top: 30px;
+ }
+ section#home .wrapper .left p a{
+    color: black;
+    font-weight:bolder;
+    padding-left: 11px;
+    text-decoration: none;
+ }
+
+
+
+ section#home .wrapper .right{}
+ section#home .wrapper .right img{
+    height:400px;
+    
+ }
+
+/* ----------------section2------------------- */
+section#about{}
+section#about .wrapper{
+    margin-bottom: 70px;
+}
+
+section#about .wrapper h1{
+text-align: center;
+font-size: 40px;
+font-weight: bolder;
+padding-top: 70px;
+}
+section#about .wrapper .bottom{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 90px;
+    
+}
+section#about .wrapper .bottom div{
+    text-align: center;
+    
+}
+
+section#about .wrapper .bottom div img{
+    height: 130px;
+}
+section#about .wrapper .bottom div p{
+    width: 70%;
+    margin-left: 70px;
+}
+
+
+#section3{
+    background-color:#008000;
+}
+#section3  .wrapper{
+    text-align: center;
+}
+#section3  .wrapper h2{
+    font-size: 50px;
+    font: weight 300px;
+    padding-top: 40px;
+}
+#section3  .wrapper p{
+    font-size:30px ;
+    margin-top: 10px;
+    padding-bottom: 40px;
+}
+
+
+
+
+#section4  .wrapper{
+    text-align: center;
+}
+#section4  .wrapper h1{
+    font-size: 40px;
+    margin-top: 70px;
+    margin-bottom: 40px;
+}
+#section4  .wrapper div{
+    display: flex;
+    justify-content: space-between;
+    width: 27%;
+    margin-left: 500px;
+}
+#section4  .wrapper div p{
+    font-size: 20px;
+    margin-bottom: 20px;
+
+
+}
+#section4  .wrapper div img{
+    height: 30px;
+    padding-bottom: 10px;
+}
+#section4  .wrapper .line{
+    height: 1px;
+    width:  28%;
+    background-color:lightgray;
+    margin-bottom: 20px;
+}
+
+
+section#section5{
+    background-color:#008000;
+}
+section#section5 .wrapper{ 
+    text-align: center;
+    padding-top: 70px;
+    padding-bottom: 50px;
+}
+section#section5 .wrapper h1{
+    font-size: 40px;
+}
+section#section5 .wrapper p{
+    margin-top: 20px;
+    font-weight: bolder;
+
+}
+section#section5 .wrapper p a{
+    background-color: white;
+    padding: 5px 15px ;
+    border-radius: 30px;
+    text-decoration: none;
+    color: black;
+}
+
+footer{
+    background-color: black;
+    color: white;
+
+}
+footer .wrapper{
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 20px;
+    padding-top: 20px;
+    
+}
+footer .wrapper ul{
+    display: flex;
+    gap:50px;
+    list-style-type: none
+}
+footer .wrapper p{
+    font-size:10px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
